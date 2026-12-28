@@ -1,0 +1,7 @@
+# GitHub repositories to pull latest *.aarch64.rpm release assets from
+# Format: owner/repo (one per line; # comments ignored)
+lanceofwhichwedream/harbour-callbacksms
+lanceofwhichwedream/harbour-callbackimmich
+lanceofwhichwedream/callback-vowifi
+lanceofwhichwedream/harbour-dailydeck
+lanceofwhichwedream/commhistory-daemon
